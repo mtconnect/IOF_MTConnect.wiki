@@ -23,6 +23,5 @@ Other notes:
     * The removal changes the _function_ of the _machine_.
 
 * Paul Kogut asked: _does a device have a way to express it is an IIOT thing?_
-
-* Is this a role or a function of the device that inheres an ability to communicate to other systems?
+    * Is this a role or a function of the device that inheres an ability to communicate to other systems?
 
